@@ -37,6 +37,8 @@ ENV DEBIAN_FRONTEND=noninteractive \
     CEZ_REVIEW_GATE=1 \
     CEZ_TELEMETRY=0 \
     CEZ_NO_BANNER=1 \
+    CEZ_ENV_PASSTHROUGH=OPENCODE_CONFIG_CONTENT \
+    OPENCODE_CONFIG_CONTENT="{\"permission\":{\"external_directory\":{\"/data/workspaces/popularia_mobile/**\":\"allow\",\"/data/workspaces/popularia_backend/**\":\"allow\"}}}" \
     PORT=8080
 
 RUN apt-get update \

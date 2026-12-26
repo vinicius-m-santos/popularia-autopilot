@@ -30,6 +30,9 @@ grep -q 'git diff --check' .ai/cezar/workflows/claude-plan-opencode.yml
 grep -q 'git diff --check' .ai/cezar/workflows/codex-plan-opencode.yml
 grep -q 'builder: "DOCKERFILE"' .railway/railway.ts
 grep -q 'volumeMounts: { "/data": cezarData }' .railway/railway.ts
+grep -q 'CEZ_ENV_PASSTHROUGH=OPENCODE_CONFIG_CONTENT' Dockerfile
+grep -q 'popularia_mobile/\\*\\*' Dockerfile
+grep -q 'popularia_backend/\\*\\*' Dockerfile
 
 if rg -n '(sk-[A-Za-z0-9_-]{16,}|gh[pousr]_[A-Za-z0-9]{20,})' \
   --glob '!README.md' --glob '!.env.example' .; then

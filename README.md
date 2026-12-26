@@ -136,6 +136,12 @@ Os workflows são arquivos YAML nativos do Cezar. Nenhum deles executa `git merg
 
 O OpenCode é marcado como experimental pelo Cezar e autoaprova suas ferramentas. Use-o somente em worktrees e repositórios dedicados, com tokens de menor privilégio.
 
+O OpenCode recebe acesso aos diretórios completos dos dois projetos gerenciados,
+`/data/workspaces/popularia_mobile` e `/data/workspaces/popularia_backend`. Isso permite
+que uma task em worktree leia o handoff e demais arquivos do projeto pai sem bloquear em
+`external_directory`. O acesso não inclui outras árvores sob `/data`; portanto, mantenha
+esses dois workspaces dedicados exclusivamente ao Cezar e não armazene segredos neles.
+
 ## Validação local
 
 Validação estática:
